@@ -10,6 +10,14 @@ folder with all networking functionality in the app.
 folder with miscellaneous helper or utility classes
 
 ### Files
+* [API](https://github.com/cornell-dti/campus-density-android/blob/master/Density/app/src/main/java/org/cornelldti/density/density/network/API.kt): a class that handles making the API requests. The functions of this class are from certain pages. <br> For example, the facilities page calls the [fetchFacilities](https://github.com/cornell-dti/campus-density-android/blob/0b3907ed68972e3b16985c1e82e0330a79240e12/Density/app/src/main/java/org/cornelldti/density/density/network/API.kt#L25) function from the API class.
+* [Endpoints](https://github.com/cornell-dti/campus-density-android/blob/master/Density/app/src/main/java/org/cornelldti/density/density/network/Endpoints.kt):
+a class that stores all the needed API endpoint URLs.
+* [FireBase](https://github.com/cornell-dti/campus-density-android/blob/master/Density/app/src/main/java/org/cornelldti/density/density/network/Firebase.kt):
+a class that handles the app's interaction with Firebase and authorizing users.
+* [JsonParser](https://github.com/cornell-dti/campus-density-android/blob/master/Density/app/src/main/java/org/cornelldti/density/density/network/JsonParser.kt):
+a class with functions that parse and reorganize API responses into data structures that are easier to work with.
+
 
 Overview
 - 
