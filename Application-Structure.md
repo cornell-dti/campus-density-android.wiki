@@ -22,6 +22,14 @@ density
      |       --- FacilityInfoPage
      |      |
      |       --- MenuListAdapter
+     |      |
+     |       --- feedback
+     |            |
+     |             --- FeedbackDialogFragment
+     |            |
+     |             --- FeedbackFragment (5 files)
+     |            |
+     |             --- FeedbackStateAdapter
      |
       --- network
      |      |
