@@ -15,8 +15,6 @@ the main activity that checks for user authorization. This class is extended by 
 * [API](https://github.com/cornell-dti/campus-density-android/blob/master/Density/app/src/main/java/org/cornelldti/density/density/network/API.kt): a class that handles making the API requests. The functions of this class are from certain pages. <br> For example, the facilities page calls the [fetchFacilities](https://github.com/cornell-dti/campus-density-android/blob/0b3907ed68972e3b16985c1e82e0330a79240e12/Density/app/src/main/java/org/cornelldti/density/density/network/API.kt#L25) function from the API class.
 * [Endpoints](https://github.com/cornell-dti/campus-density-android/blob/master/Density/app/src/main/java/org/cornelldti/density/density/network/Endpoints.kt):
 a class that stores all the API endpoint URLs.
-* [FireBase](https://github.com/cornell-dti/campus-density-android/blob/master/Density/app/src/main/java/org/cornelldti/density/density/network/Firebase.kt):
-a class that handles the app's interaction with Firebase and authorizing users.
 * [JsonParser](https://github.com/cornell-dti/campus-density-android/blob/master/Density/app/src/main/java/org/cornelldti/density/density/network/JsonParser.kt):
 a class with functions that parse & reorganize API responses into data structures that align with our models.
 
@@ -59,8 +57,6 @@ density
      |       --- API
      |      |
      |       --- Endpoints
-     |      |
-     |       --- Firebase
      |      |
      |       --- JsonParser
      |
