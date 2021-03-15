@@ -11,7 +11,7 @@ folder with miscellaneous helper or utility classes. For instance, [FluxUtil](ht
 
 ### Files
 * [BaseActivity](https://github.com/cornell-dti/campus-density-android/blob/master/Density/app/src/main/java/org/cornelldti/density/density/BaseActivity.kt):
-the main activity that checks for user authorization. This class is extended by other activities.
+the main activity that checks for Firebase user authorization. This class is extended by other activities.
 * [API](https://github.com/cornell-dti/campus-density-android/blob/master/Density/app/src/main/java/org/cornelldti/density/density/network/API.kt): a class that handles making the API requests. The functions of this class are from certain pages. <br> For example, the facilities page calls the [fetchFacilities](https://github.com/cornell-dti/campus-density-android/blob/0b3907ed68972e3b16985c1e82e0330a79240e12/Density/app/src/main/java/org/cornelldti/density/density/network/API.kt#L25) function from the API class.
 * [Endpoints](https://github.com/cornell-dti/campus-density-android/blob/master/Density/app/src/main/java/org/cornelldti/density/density/network/Endpoints.kt):
 a class that stores all the API endpoint URLs.
