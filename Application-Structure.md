@@ -37,6 +37,15 @@ density
      |       --- FacilitiesActivity
      |      |
      |       --- FacilitiesListAdapter
+     |      |
+     |       --- mainfeedback
+     |            |
+     |             --- MainFeedbackDialogFragment
+     |            |
+     |             --- MainFeedbackFragments (5 files)
+     |            |
+     |             --- MainFeedbackStateAdapter
+     |
      |
       --- facilitydetail
      |      |
